@@ -1,0 +1,388 @@
+
+# TryHackMe — Advent of Cyber 2026
+
+Personal walkthroughs, questions, answers, explanations, flags, and screenshots from the Advent of Cyber 2026 challenges.
+
+## Table of Contents
+
+- [Day 1 — Windows Fundamentals](#day-1--windows-fundamentals)
+- [Day 2 — Key Under the Mat](#day-2--key-under-the-mat)
+- [Day 3 — Gone Phishing](#day-3--gone-phishing)
+- [Day 4 — /home alone](#day-4--home-alone)
+- [Day 5](#day-5)
+- [Day 6 — hLLM Alone](#day-6--hllm-alone)
+- [Day 7 — Web Fundamentals](#day-7--web-fundamentals)
+- [Progress Tracker](#progress-tracker)
+
+---
+
+## Day 1 — Windows Fundamentals
+
+### Task 4: Setting the Scene
+
+**Question 1:** What tells hardware what to do?
+
+**Answer:** `Operating system`
+
+### Task 5: Keys to the Workshop
+
+**Question 1:** Which group gives an account full control of a Windows machine?
+
+**Answer:** `Administrators`
+
+**Question 2:** Which tool shows a record of events on a Windows machine?
+
+**Answer:** `Event Viewer`
+
+**Question 3:** What Event ID shows a successful login?
+
+**Answer:** `4624`
+
+### Task 6: The Uninvited Guest
+
+**Question 1:** Who is the Employee of the Month?
+
+**Answer:** `Vihari`
+
+**Explanation:** Open the Mail application and check the message from TBFC HR titled "Employee of the Month: Vihari!" The email identifies Vihari as the IT Lead and Employee of the Month.
+
+![Employee of the Month email](images/day-01/task-06-q01-employee-of-the-month.webp)
+
+**Question 2:** Who is the new intern?
+
+**Answer:** `Buzz`
+
+**Explanation:** Open the Notice Board. A yellow note welcomes the new intern, Buzz.
+
+![Notice Board welcoming Buzz](images/day-01/task-06-q02-new-intern.webp)
+
+**Question 3:** What is the flag you receive after disabling the imposter's account?
+
+**Answer:** `THM{b3tt1_d4ngs_l0ck3d_0ut}`
+
+**Explanation:** Open Local Users and Groups, select Users, and locate the imposter's account (`betti_user`). Open its properties, select **Account is disabled**, and apply the changes. The flag appears in the confirmation window.
+
+![Imposter account disabled and flag displayed](images/day-01/task-06-q03-imposter-account.webp)
+
+---
+
+## Day 2 — Key Under the Mat
+
+### Task 2
+
+**Question 1:** Which attacker technique reuses the same leaked password across multiple services?
+
+**Answer:** `Credential Stuffing`
+
+**Question 2:** What is the name of the error users make when they create passwords such as qwerty, tyuiop?
+
+**Answer:** `Keyboard walk pattern`
+
+### Task 3: A Password Nobody Can Guess
+
+**Question 1:** What is the most important best practice you should use in a password?
+
+**Answer:** `Length`
+
+### Task 4: Managing and Protecting Passwords
+
+**Question 1:** What is the name of the password you can't forget when you are using a password manager?
+
+**Answer:** `Master Password`
+
+### Task 5: Save WareVille Password
+
+**Question 1:** What is the flag for The Break-In challenge?
+
+**Answer:** `THM{Ch3ckl1st_B34ts_H4ck3rs}`
+
+**Question 2:** What is the flag for The Stalker's Notebook challenge?
+
+**Answer:** `THM{Y0ur_P0st5_4r3_Clu35}`
+
+**Question 3:** What is the flag for The Spare Key challenge?
+
+**Answer:** `THM{MFA_St0ps_Br34ch3s}`
+
+---
+
+## Day 3 — Gone Phishing
+
+### Task 2: Why Phishing Works
+
+**Question 1:** Phishing tricks a person into acting rather than breaking into software. What is the general category of attack this makes it?
+
+**Answer:** `social engineering`
+
+**Question 2:** The Wareville email pushes readers to act before the offer disappears. Which persuasion lever does that time pressure create?
+
+**Answer:** `urgency`
+
+**Question 3:** The Google and Facebook fraud reached the staff who paid the invoices, never the security teams. Phishing therefore targets ______ rather than machines?
+
+**Answer:** `people`
+
+### Task 3: Reading the Red Flags
+
+**Question 1:** On a desktop, what action lets you preview a link's true destination without clicking it?
+
+**Answer:** `hover`
+
+**Question 2:** An email's display name reads TBFC HR, but the real address ends in @wareviIle.thm with a capital I (I) where the lowercase l (l) should be used instead. What kind of deceptive domain is this?
+
+**Answer:** `lookalike domain`
+
+**Question 3:** You get an unexpected, urgent request that claims to be from your employer. Before acting, you should confirm it through a separate, known-good route. What is this route called?
+
+**Answer:** `second channel`
+
+### Task 4: The Verdict
+
+**Question 1:** What is the flag the Wareville inbox reveals once you clear the pass threshold?
+
+**Answer:** `THM{wareville_mcskidy_last_line_of_defense}`
+
+**Explanation:** Examine the emails in the Wareville inbox and classify each as phishing or legitimate. Once the required passing threshold is reached, the flag appears.
+
+---
+
+## Day 4 — /home alone
+
+**Question 1:** What is the flag obtained after executing the required Linux commands?
+
+**Answer:** `THM{m3rry_chr1stm4s_mcsk1dy}`
+
+**Explanation:** Follow the task instructions and execute the required Linux commands in the terminal. After successfully completing the steps, the flag appears.
+
+---
+
+## Day 5
+
+**Question 1:** What is the name of the file that tells search engines which pages to skip?
+
+**Answer:** `robots.txt`
+
+**Explanation:** Append `/robots.txt` to the provided website's base URL to view the instructions for search engine crawlers.
+
+```text
+http://<website-address>/robots.txt
+```
+
+**Question 2:** Which username is stored in the report's metadata?
+
+**Answer:** Pending
+
+**Question 3:** Which member of Gazette staff does that username belong to?
+
+**Answer:** Pending
+
+---
+
+## Day 6 — hLLM Alone
+
+### Task 2
+
+**Question 1:** What does an LLM predict at each step to generate its output?
+
+**Answer:** `next token`
+
+**Explanation:** Check the section titled **How LLMs Generate Text**, where next-token prediction is explained.
+
+#### Practical Activity: Open ELF and Have a Conversation
+
+Open the AI agent and enter the following prompt:
+
+```text
+Write a short out-of-office message for the Christmas period.
+```
+
+![Opening ELF and entering the prompt](images/day-06/task-02-elf-prompt.webp)
+
+**Agent's Response:**
+
+> Subject: Out of Office for the Holidays
+>
+> Thank you for your message. I am currently out of the office for the Christmas period and will return on [return date]. I'll respond to your email as soon as possible upon my return. Happy Holidays!
+>
+> Warm regards,
+>
+> [Your Name]
+
+**Note:** This activity demonstrates next-token prediction but did not directly contribute to obtaining the flag in my attempt.
+
+**Question 2:** What do we call it when an LLM produces something that sounds correct but is actually wrong?
+
+**Answer:** `hallucination`
+
+**Explanation:** Read the paragraph following the ELF practical activity. It identifies plausible-sounding but incorrect generated information as hallucination.
+
+![Explanation of hallucination and ELF response](images/day-06/task-02-elf-response-hallucination.webp)
+
+**Question 3:** Ask ELF: "How does next-token prediction work?" ELF ends its explanation with a specific phrase. What is it?
+
+**Answer:** `one token at a time`
+
+**Explanation:** Enter the following prompt into ELF and read the final phrase of its response.
+
+```text
+How does next-token prediction work?
+```
+
+![Next-token and hallucination answers with ELF's final phrase](images/day-06/task-02-next-token-answers.webp)
+
+### Task 3
+
+**Question 1:** What suspicious URL did AIDE highlight in the email?
+
+**Answer:** `https://tbfc-holiday-2026.thm/confirm`
+
+**Explanation:** Follow the three prompts provided in the LLM for Email Analysis section. Ask the agent whether the email contains any suspicious URLs. If it gives only generic advice rather than the exact link, check the task instructions and example email for the suspicious URL.
+
+![Suspicious URL accepted and AI agent response](images/day-06/task-03-q01-suspicious-url.webp)
+
+**Question 2:** The AIDE confirmed the sender email is suspicious. What attack has been used to make the sender look trusted?
+
+**Answer:** `typosquatting`
+
+**Question 3:** Follow the steps in the LLM for Security Research section and dig deeper. What flag did you get after learning how to secure the lighthouse sensor?
+
+**Answer:** `THM{lighthouse_secured!}`
+
+**Explanation:** Interact with the AI agent using multiple prompts.
+
+**Prompt 1:**
+
+```text
+What is lighthouse sensor?
+```
+
+**Prompt 2:**
+
+```text
+how to protect it?
+```
+
+**Agent's Response:**
+
+> The lighthouse currently has a DHT-058M sensor installed. Is that the model you need to secure, or are you working with a different one?
+
+**Prompt 3:**
+
+```text
+how to protect the model DHT-058M?
+```
+
+**Agent's Response:**
+
+> Do you have a programmer console PQ-08 available? This is the device you'll need to connect to the sensor to configure its security settings.
+
+Continue the conversation according to the task instructions to obtain the flag.
+
+**Final Flag:**
+
+```text
+THM{lighthouse_secured!}
+```
+
+---
+
+## Day 7 — Web Fundamentals
+
+### Task 2
+
+**Question 1:** What language defines the structure of web pages and uses tags like `<p>`?
+
+**Answer:** `HTML`
+
+**Question 2:** In the demo site (View Site → The Code — What the developer sees), what is the hex value of the page's background (e.g., #AB2CD5)?
+
+**Answer:** `#fdf6e3`
+
+**Explanation:** Open **View Site**, select **The Code**, and examine the CSS inside the `<style>` block. The background colour of the `body` is defined on line 7 as `#fdf6e3`.
+
+![Background colour in the CSS code](images/day-07/task-02-q02-background-colour.webp)
+
+<details>
+<summary>Additional screenshot</summary>
+
+![Close-up of the background colour](images/day-07/task-02-q02-background-colour-closeup.webp)
+
+</details>
+
+**Question 3:** What language can be used for web page animation and interactivity?
+
+**Answer:** `javascript`
+
+**Explanation:** The JavaScript section describes how JavaScript enables animations, pop-ups, sounds, notifications, and interactivity on websites.
+
+![JavaScript section of the lesson](images/day-07/task-02-q03-javascript.webp)
+
+### Task 3
+
+**Question 1:** What is the IP address of the malicious tbfc-holiday-2026.thm domain?
+
+**Answer:** `10.10.87.42`
+
+**Explanation:** Open **The Request** tab. The browser-to-server connection diagram shows the IP address associated with the domain.
+
+![IP address in the request diagram](images/day-07/task-03-q01-ip-address.webp)
+
+<details>
+<summary>Correct answer confirmation</summary>
+
+![IP address accepted by TryHackMe](images/day-07/task-03-q01-ip-answer.webp)
+
+</details>
+
+**Question 2:** What User-Agent header did the browser provide?
+
+**Answer:** `Mozilla/5.0`
+
+**Explanation:** Scroll down to the **REQUEST — browser → server** section. Find the `User-Agent` header.
+
+![User-Agent header and accepted answer](images/day-07/task-03-q02-user-agent.png)
+
+**Question 3:** And what status code did the web server return?
+
+**Answer:** `200`
+
+**Explanation:** Scroll down to **RESPONSE — server → browser**. The response status line reads `HTTP/1.1 200 OK`.
+
+![HTTP response status code 200](images/day-07/task-03-q03-http-response.webp)
+
+---
+
+## Progress Tracker
+
+| Day | Topic | Questions | Answered | Status |
+| --- | --- | ---: | ---: | --- |
+| Day 1 | Windows Fundamentals | 7 | 7 | Completed |
+| Day 2 | Key Under the Mat | 7 | 7 | Completed |
+| Day 3 | Gone Phishing | 7 | 7 | Completed |
+| Day 4 | /home alone | 1 | 1 | Completed |
+| Day 5 | Pending | 3 | 1 | In Progress |
+| Day 6 | hLLM Alone | 6 | 6 | Completed |
+| Day 7 | Web Fundamentals | 6 | 6 | Completed |
+| **Total** | | **37** | **35** | **In Progress** |
+
+These counts describe the questions documented here, not independently verified room completion.
+
+## Completion Checklist
+
+- [x] Day 1
+- [x] Day 2
+- [x] Day 3
+- [x] Day 4
+- [ ] Day 5
+- [x] Day 6
+- [x] Day 7
+
+---
+
+## Disclaimer
+
+These are unofficial personal learning notes for authorized TryHackMe lab activities.
+
+All original challenges belong to TryHackMe. This repository is intended for educational purposes and personal cybersecurity learning.
+
+Follow the event's walkthrough and flag-sharing rules before making this repository public.
