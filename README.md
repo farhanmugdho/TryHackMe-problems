@@ -898,6 +898,9 @@ THM{EV1DENCE_B4_CL41MS}
 
 ---
 
+## You will get rest of the problems in the website below (from day 14-24):
+https://medium.com/@intesarmugdho
+
 ## About This Repository
 
 **Platform:** [TryHackMe](https://tryhackme.com/)
